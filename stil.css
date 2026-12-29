@@ -112,3 +112,6 @@ textarea{width:100%;min-height:96px;border:0;border-radius:14px;background:var(-
 .yaz{-webkit-mask:linear-gradient(#000 82%,transparent) no-repeat 0 0/100% 0;mask:linear-gradient(#000 82%,transparent) no-repeat 0 0/100% 0;animation:murek var(--d) var(--w) linear forwards}@keyframes murek{to{-webkit-mask-size:100% 124%;mask-size:100% 124%}}
 /* brooch pieces fly in */
 .kar img{animation:prc 1.1s both cubic-bezier(.2,.8,.2,1)}.kar img:nth-child(1){--a:-70px,-50px;--b:-24deg}.kar img:nth-child(2){--a:70px,-50px;--b:20deg;animation-delay:.18s}.kar img:nth-child(3){--a:-70px,60px;--b:18deg;animation-delay:.36s}.kar img:nth-child(4){--a:70px,60px;--b:-22deg;animation-delay:.54s}@keyframes prc{from{transform:translate(var(--a)) rotate(var(--b)) scale(1.15);opacity:0}}
+
+/* app tabs and game menu */
+#tabs.iki2{grid-template-columns:1fr 1fr}.men{width:100%;text-align:left;padding:10px}.men img{width:64px;height:78px;object-fit:cover;border-radius:12px;flex:none}.oy>.b{width:100%;margin:0}
