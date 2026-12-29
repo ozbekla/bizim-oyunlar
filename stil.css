@@ -115,3 +115,15 @@ textarea{width:100%;min-height:96px;border:0;border-radius:14px;background:var(-
 
 /* app tabs and game menu */
 #tabs.iki2{grid-template-columns:1fr 1fr}.men{width:100%;text-align:left;padding:10px}.men img{width:64px;height:78px;object-fit:cover;border-radius:12px;flex:none}.oy>.b{width:100%;margin:0}
+
+/* hotel game */
+.yzl{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}.yzl figure{margin:0}.yzl img{position:static;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:9px;display:block;box-shadow:0 4px 14px #0007}.yzl figcaption{font-size:14px;line-height:1.3;margin-top:5px;text-align:center}
+.fis{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin-bottom:14px}.fis p{margin:0;background:#fffaee;border:1px solid #d9c6a2;padding:10px 12px;text-align:center}.fis p:nth-child(odd){transform:rotate(-2deg)}.fis p:nth-child(3n){transform:rotate(2.5deg)}
+.isk em{font-style:normal;font-size:11.5px;opacity:.85;line-height:1.15}
+.krt{transform-origin:362px 334px;transition:transform .55s cubic-bezier(.3,.8,.3,1)}
+.mak.don{animation:don 1.6s linear infinite}@keyframes don{to{transform:rotate(-360deg)}}.tu.bas1{fill:#ffd48a}
+.oda{position:relative;align-self:center;width:min(100%,calc((100dvh - 330px)*.5625));aspect-ratio:756/1344;border-radius:14px;overflow:hidden;touch-action:none;cursor:crosshair}.oda img{width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.oda .isk1{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle 105px at var(--x) var(--y),#ffdc9626 0,#ffdc960d 55%,#050812e0 100%)}
+.oda i{position:absolute;width:26px;height:26px;margin:-13px;border-radius:50%;background:radial-gradient(circle,#fff 0,#ffe6a8 25%,#ffe6a800 70%);animation:pir 2.6s infinite;pointer-events:none}@keyframes pir{0%,55%,100%{opacity:0;transform:scale(.3)}75%{opacity:.95;transform:scale(1)}}.oda i.bu{animation:none;opacity:1;background:none;box-shadow:0 0 0 3px #ffd48a}
+.odb{margin-bottom:11px}
+.yap.g .ipm{color:var(--soluk)}#evb+.b{margin:0 0 14px}.oda i{min-width:26px;max-height:26px;flex:none;padding:0;line-height:0}
